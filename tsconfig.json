@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",             
+    "module": "commonjs",           
+    "rootDir": "./src",             
+    "outDir": "./dist",             
+    "strict": true,                 
+    "esModuleInterop": true,        
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
+
+
+// "rootDir": "./src",        TS reads only from src/
+// "outDir": "./dist"         Compiled JS files go to dist/
+// "strict": true             It makes your code bug-proof.
+// "skipLibCheck": true    
+// "strictNullChecks": true   No more undefined/null random crashes.
+// "esModuleInterop": true    allow mixing modern ES imports with old CommonJS packages.
+// "noImplicitAny": true      forces you to give types of your variables, saves your backend from runtime bugs..
